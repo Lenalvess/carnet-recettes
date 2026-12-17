@@ -1,0 +1,15 @@
+1) Pour que ce soit bien sur notre compte github qu'on dépose le travail.
+2) Un jeton permet de réduire les restrictions et de limiter les actions et on peut y mettre fin quand on le veut.
+
+Partie 1:
+
+1) 14 décembre 2026, gitster, 2 fichiers. 
+2) GitLab et Bitbucket.
+3) Vrai (c'est en local). Faux (c'est une plateforme GitHub avec des alternatives), Faux (il faut le push). Vrai (avec GitLab par exemple). Vrai.
+4) Git est la recette et GitHub est le plat.
+
+Partie 2 : 
+
+1) J'ai deux commits avant le push et 5 après.
+2) C'est pas le même car on l'a modifié en local sans le mettre sur GitHub et celuii dans le panier n'a pas été modifié.
+
