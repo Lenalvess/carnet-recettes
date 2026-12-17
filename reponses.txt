@@ -13,3 +13,8 @@ Partie 2 :
 1) J'ai deux commits avant le push et 5 après.
 2) C'est pas le même car on l'a modifié en local sans le mettre sur GitHub et celuii dans le panier n'a pas été modifié.
 
+5) Pour choisir ce qu'on désire envoyer et ça nous permet de filtrer?
+6) fix(dessert) : Correction tiramisu feat(plat) : Ajoute soupe style(README) : Mise en forme
+7) Car on ne l'avait pas push il est resté chez nous.
+
+
